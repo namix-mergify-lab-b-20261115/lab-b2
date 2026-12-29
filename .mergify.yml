@@ -5,3 +5,5 @@ queue_rules:
     merge_conditions:
       - check-success = never-reported
     merge_method: squash
+conflict_resolvers:
+  - auto: true
